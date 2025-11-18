@@ -22,5 +22,5 @@ window.addEventListener('load', () => {
   else if (horas < 18) saudacao = 'Boa tarde!';
   else saudacao = 'Boa noite!';
 
-  apresentacao.textContent = `${saudacao} Seja bem-vindo ao meu portfólio. Meu nome é [Seu Nome], e sou um desenvolvedor front-end júnior.`;
+  apresentacao.textContent = `${saudacao} Seja bem-vindo ao meu portfólio. Meu nome é Guilherme, e sou um desenvolvedor front-end júnior.`;
 });
